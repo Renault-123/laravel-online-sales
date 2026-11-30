@@ -1,8 +1,8 @@
 {
-  "framework": "container",
   "services": {
     "web": {
       "root": ".",
+      "framework": "container",
       "entrypoint": "Dockerfile.vercel"
     }
   }
